@@ -32,30 +32,30 @@ The image is rendered live from the keyless endpoint, so it follows the tax auth
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-29 by South African Revenue Service (customs rates of exchange) — 20 rates. Updated 2026-12-29.</summary>
+<summary>Table as text: published 2026-12-30 by South African Revenue Service (customs rates of exchange) — 20 rates. Updated 2026-12-30.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| ZAR | AED | reference | 0.203005 |
-| ZAR | AUD | reference | 0.08365 |
-| ZAR | BRL | reference | 0.313863 |
-| ZAR | BWP | reference | 0.77025 |
-| ZAR | CAD | reference | 0.0787 |
-| ZAR | CHF | reference | 0.0472 |
-| ZAR | CNY | reference | 0.36888 |
-| ZAR | DKK | reference | 0.38345 |
-| ZAR | EUR | reference | 0.051644 |
-| ZAR | GBP | reference | 0.043114 |
-| ZAR | HKD | reference | 0.4283 |
-| ZAR | INR | reference | 5.168538 |
-| ZAR | JPY | reference | 8.9131 |
-| ZAR | MWK | reference | 92.0302 |
-| ZAR | NOK | reference | 0.54245 |
-| ZAR | NZD | reference | 0.10065 |
-| ZAR | RUB | reference | 4.547302 |
-| ZAR | SEK | reference | 0.57595 |
-| ZAR | THB | reference | 1.879971 |
-| ZAR | USD | reference | 0.055276 |
+| ZAR | AED | reference | 0.202449 |
+| ZAR | AUD | reference | 0.0836 |
+| ZAR | BRL | reference | 0.312752 |
+| ZAR | BWP | reference | 0.76805 |
+| ZAR | CAD | reference | 0.07875 |
+| ZAR | CHF | reference | 0.04715 |
+| ZAR | CNY | reference | 0.367261 |
+| ZAR | DKK | reference | 0.384 |
+| ZAR | EUR | reference | 0.051706 |
+| ZAR | GBP | reference | 0.043164 |
+| ZAR | HKD | reference | 0.4272 |
+| ZAR | INR | reference | 5.161542 |
+| ZAR | JPY | reference | 8.8819 |
+| ZAR | MWK | reference | 91.8667 |
+| ZAR | NOK | reference | 0.5448 |
+| ZAR | NZD | reference | 0.10045 |
+| ZAR | RUB | reference | 4.544681 |
+| ZAR | SEK | reference | 0.5769 |
+| ZAR | THB | reference | 1.871913 |
+| ZAR | USD | reference | 0.05512 |
 
 </details>
 
